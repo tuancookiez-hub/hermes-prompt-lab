@@ -1,5 +1,7 @@
 # Prompt Lab
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-prompt-lab)](LICENSE) [![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-prompt-lab)](https://www.python.org/) [![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-blueviolet)](https://hermesagent.com/docs/user-guide/features/plugin-catalog) [![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-prompt-lab)](https://github.com/tuancookiez-hub/hermes-prompt-lab/commits/main)
+
 Rewrites a normal request as a clearer prompt for an AI agent, in a voice you choose.
 
 ![Typing a request, pressing the sparkle, then switching the voice in Settings and rewriting again](assets/demo.gif)
